@@ -1,7 +1,7 @@
-def cart_total(its):
+def cart_total(items):
     total = 0
-    for its in its:
-        total = total + its["price"] * its["qty"]
+    for item in items:
+        total = total + item["price"] * item["qty"]
     return total
 
 
